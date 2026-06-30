@@ -1,0 +1,145 @@
+canonical_identifier: bkk:krp/KR4h0174/v1
+canonical_location: https://kanripo.org/bkk/KR4h0174/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 全上古三代秦漢三國六朝文
+  identifiers:
+    krp: KR4h0174
+  tags:
+    kr-categories: KR4h
+    tls-dates: dat04500
+  source:
+    repository: tls-texts
+    path: data/tls/KR4h0174.xml
+  edition:
+    short: bkk
+assets:
+  parts:
+  - {seq: 1, filename: KR4h0174_001.yaml, hash: 'sha256:026c6d31b5ac8bea496ccb772ac5eb21f1f88624496e6998d0a2ac48752182bf'}
+  - {seq: 2, filename: KR4h0174_002.yaml, hash: 'sha256:e34859b8056cd0ccd09c1117fd06f26fc8e4468bd66a01bb9f2b55ba76a4d5e3'}
+  - {seq: 3, filename: KR4h0174_003.yaml, hash: 'sha256:7a5f945c7f32afb9b6d6f206b214e0876d0444836c451121ca07fff8d06ed698'}
+  - {seq: 4, filename: KR4h0174_004.yaml, hash: 'sha256:6036f782ae04161fd301dcd9814a7842226b7ddd5110c14037f9d89db525f232'}
+  - {seq: 5, filename: KR4h0174_005.yaml, hash: 'sha256:d551960d085febe12f5a27a65da4f2eb286f0a0fa2e833f3bb3d95426df57d89'}
+  - {seq: 6, filename: KR4h0174_006.yaml, hash: 'sha256:ceb756ed174e45f08ac2f86c21e79facaa0f453586a0ffae01db10b92cc52711'}
+  - {seq: 7, filename: KR4h0174_007.yaml, hash: 'sha256:b73bef7393dbfefbcbdb2d8fd1f4e1b3c8d47821b037a7d57595ea11d3a168d2'}
+  - {seq: 8, filename: KR4h0174_008.yaml, hash: 'sha256:c93553577e368684f2f7e8dcd17cca84456e3eb7ba24c8f0eab90da21611e863'}
+  - {seq: 9, filename: KR4h0174_009.yaml, hash: 'sha256:fe2b92a91d894adeeba5a1487d4c6be2463797fef46e37b421c9eb9132707c54'}
+  - {seq: 10, filename: KR4h0174_010.yaml, hash: 'sha256:0bb78bd2208179b5c244a51603def3de7ea12a3b289c5198c291e0164e9d7997'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR4h0174_001.markers.yaml, hash: 'sha256:c528264298ebefdba13b4fbeaf845246f7283eba808ec7db093129edee4de7cc'}
+  - {seq: 2, role: markers, filename: assets/KR4h0174_002.markers.yaml, hash: 'sha256:97248ca28843f6c9d7fbfbccbcfee20edb08c651a969f03b2a69116361f85e95'}
+  - {seq: 3, role: markers, filename: assets/KR4h0174_003.markers.yaml, hash: 'sha256:e3dad59ad9718aeede8b7e763b0cb13eeb4cb4ec63f768f35d5927e8b2abce4f'}
+  - {seq: 4, role: markers, filename: assets/KR4h0174_004.markers.yaml, hash: 'sha256:c005a7039164a07de2f7e11046b84f467ba149d176294cb8c6aad4db599ddef6'}
+  - {seq: 5, role: markers, filename: assets/KR4h0174_005.markers.yaml, hash: 'sha256:0d7675b1fd271f5e4ed490bd3cbd677bae219dccab66dba8eb75989a5013edd4'}
+  - {seq: 6, role: markers, filename: assets/KR4h0174_006.markers.yaml, hash: 'sha256:e72d95ec93073cd1220921442eebe49586bc5231ac7230a3e98862811da93b72'}
+  - {seq: 7, role: markers, filename: assets/KR4h0174_007.markers.yaml, hash: 'sha256:439de1b1c608d4fdd2f517233d7f9f69fce0fe4ccc36867c9476874de0e6e39d'}
+  - {seq: 8, role: markers, filename: assets/KR4h0174_008.markers.yaml, hash: 'sha256:381311cf7e0f31f6aacf57259b29a237fcd1df2992f1ee5c3ecf7e59c1d1f282'}
+  - {seq: 9, role: markers, filename: assets/KR4h0174_009.markers.yaml, hash: 'sha256:77ff97c49f9086c27cafe05abab35ffea37e7e6fab287a19962e477cc3545719'}
+  - {seq: 10, role: markers, filename: assets/KR4h0174_010.markers.yaml, hash: 'sha256:4074a61a27c020cdec4b5d82e7062d165c0fc7bc986b19e7f02e00e94eef57b4'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR4h0174_CHANT_001-1a.1-h
+    span:
+    - body
+    - 0
+    - 5944
+  label: 神武帝
+  type: section
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR4h0174_CHANT_002-1a.1-h
+    span:
+    - body
+    - 0
+    - 5789
+  label: 孝昭帝
+  type: section
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR4h0174_CHANT_003-1a.1-h
+    span:
+    - body
+    - 0
+    - 5169
+  label: 邢邵
+  type: section
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR4h0174_CHANT_004-1a.1-h
+    span:
+    - body
+    - 0
+    - 7464
+  label: 魏收
+  type: section
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR4h0174_CHANT_005-1a.1-h
+    span:
+    - body
+    - 0
+    - 5461
+  label: 杜弼
+  type: section
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR4h0174_CHANT_006-1a.1-h
+    span:
+    - body
+    - 0
+    - 4937
+  label: 宋遊道
+  type: section
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR4h0174_CHANT_007-1a.1-h
+    span:
+    - body
+    - 0
+    - 4128
+  label: 鄭述祖
+  type: section
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR4h0174_CHANT_008-1a.1-h
+    span:
+    - body
+    - 0
+    - 4934
+  label: 劉逖
+  type: section
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR4h0174_CHANT_009-1a.1-h
+    span:
+    - body
+    - 0
+    - 4692
+  label: 卷九
+  type: section
+  level: 1
+- ref:
+    seq: 10
+    marker_id: KR4h0174_CHANT_010-1a.1-h
+    span:
+    - body
+    - 0
+    - 3790
+  label: 卷十
+  type: section
+  level: 1
+hash: sha256:5eeee1e5ccd602b1c47217d822d4f5a5a2283568dcd3d3766441ba1c7e2b222a
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
